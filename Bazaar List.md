@@ -159,14 +159,3 @@ Once an offer is unlocked, purchase it from the Bazaar for the listed price in G
 | 📘 Grimoire: Sage | **Sage's Monograph ×1** | Speak to any merchants 100 times. | 25,000 |
 | 📘 Grimoire: Scholar | **Scholar's Monograph ×1** | Speak to armor merchants 15 times. | 22,000 |
 | 📘 Grimoire: Warmage | **Warmage's Monograph ×1** | Check a Hunt Board 20 times. | 20,000 |
-
-## Version Notes
-
-- This list reflects the actual **P09E** data, not just proposed recipes.
-- Compared with the older public chart, **Joyeuse** currently requires only **Water Stone ×12** and **Wolf Pelt ×32**.
-- **Brutal Butcher** currently requires **Soul Powder ×2**.
-- **Wyrmhero Blade** currently requires **High Arcana ×1**.
-- **Excalibur** currently uses **Holy Stone** rather than **Holy Mote**.
-- The shorter in-game names **Brotherhood**, **M. Greatsword**, and **Dragon Whisker** refer to the equipment previously documented as **Brotherhood Fratani**, **Mythril Greatsword**, and **Dragon's Whisker**.
-- The Monograph unlock requirements listed here follow the original FFXII conditions. They were not changed in P09E, but have not been independently verified against every earlier RJS script revision.
-- Not every single offer has been individually verified in live gameplay yet.
