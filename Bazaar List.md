@@ -98,7 +98,7 @@ All prices are in Gil. Item names and quantities follow the current in-game data
 | 🔵 **Trade** | Iron Colossus | **Zanbato** | Charged Gizzard ×3 · Wyrm Bone ×3 · Scorpio Gem ×4 | 70,000 |
 | 🔵 **Trade** | Jove's Gift | **Jupiter Gift** | Beastlord Horn ×3 · Moon Ring ×3 · Sagittarius Gem ×4 | 100,000 |
 | 🔵 **Trade** | Death's Toll | **Death's Horn** | Mythril ×3 · Corpse Fly ×3 · Aquarius Gem ×4 | 60,000 |
-| 📘 **Unlock** | Grimoire' Scholar | **Scholar's Monograph ×1** | Special unlock condition (see in-game progression) | 22,000 |
+| 📘 **Unlock** | Grimoire' Scholar | **Scholar's Monograph ×1** | Speak to armor merchants 15 times. | 22,000 |
 
 ### Retained offers (42)
 
@@ -157,14 +157,14 @@ All prices are in Gil. Item names and quantities follow the current in-game data
 | 🔵 **Trade** | Matchless Metal | **Gemsteel** | Scarletite ×1 · Damascus Steel ×2 · Hell-Gate's Flame ×2 | 29,997 |
 | 🔵 **Trade** | The Sunflower | **Tournesol** | Gemsteel ×3 · Empyreal Soul ×3 · Serpentarius ×3 | 600,000 |
 | 🔵 **Trade** | Mystic Substance | **Dark Energy** | Grimoire Togail ×3 · Grimoire Aidhed ×3 · Bat Wing ×1 | 14,999 |
-| 📘 **Unlock** | Grimoire' Hunter | **Hunter's Monograph ×1** | Special unlock condition (see in-game progression) | 18,000 |
-| 📘 **Unlock** | Grimoire' Knight | **Knight's Monograph ×1** | Special unlock condition (see in-game progression) | 19,000 |
-| 📘 **Unlock** | Grimoire' Dragoon | **Dragoon's Monograph ×1** | Special unlock condition (see in-game progression) | 22,000 |
-| 📘 **Unlock** | Grimoire' Sage | **Sage's Monograph ×1** | Special unlock condition (see in-game progression) | 25,000 |
-| 📘 **Unlock** | Grimoire' Mage | **Mage's Monograph ×1** | Special unlock condition (see in-game progression) | 21,000 |
-| 📘 **Unlock** | Grimoire' Warmage | **Warmage's Monograph ×1** | Special unlock condition (see in-game progression) | 20,000 |
+| 📘 **Unlock** | Grimoire' Hunter | **Hunter's Monograph ×1** | Complete the Thextera hunt, then speak to Gatsly in Muthru Bazaar. | 18,000 |
+| 📘 **Unlock** | Grimoire' Knight | **Knight's Monograph ×1** | Speak to weapon merchants 30 times. | 19,000 |
+| 📘 **Unlock** | Grimoire' Dragoon | **Dragoon's Monograph ×1** | Check a Hunt Board 40 times. | 22,000 |
+| 📘 **Unlock** | Grimoire' Sage | **Sage's Monograph ×1** | Speak to any merchants 100 times. | 25,000 |
+| 📘 **Unlock** | Grimoire' Mage | **Mage's Monograph ×1** | Speak to magick merchants 25 times. | 21,000 |
+| 📘 **Unlock** | Grimoire' Warmage | **Warmage's Monograph ×1** | Check a Hunt Board 20 times. | 20,000 |
 | 🔵 **Trade** | Morbid Urn | **Canopic Jar** | Horakhty's Flame ×1 · Phobos Glaze ×1 · Deimos Clay ×1 | 250,000 |
 
 ---
 
-**Version notes:** This list reflects the actual P09E data, not proposed recipes. Compared with the previously published chart, Joyeuse currently requires only Water Stone ×12 and Wolf Pelt ×32; Brutal Butcher requires Soul Powder ×2; Wyrmhero Blade requires High Arcana ×1. Excalibur uses Holy Stone (previously documented as Holy Mote). The shorter in-game names Brotherhood, M. Greatsword and Dragon Whisker refer to the equipment previously listed as Brotherhood Fratani, Mythril Greatsword and Dragon's Whisker. The special Monograph unlock conditions are not specified here. The offers have not all been individually verified in gameplay.
+**Version notes:** This list reflects the actual P09E data, not proposed recipes. Compared with the previously published chart, Joyeuse currently requires only Water Stone ×12 and Wolf Pelt ×32; Brutal Butcher requires Soul Powder ×2; Wyrmhero Blade requires High Arcana ×1. Excalibur uses Holy Stone (previously documented as Holy Mote). The shorter in-game names Brotherhood, M. Greatsword and Dragon Whisker refer to the equipment previously listed as Brotherhood Fratani, Mythril Greatsword and Dragon's Whisker. The Monograph unlock requirements listed above follow the original FFXII conditions; they were not changed in P09E, but have not been independently verified against earlier RJS script modifications. Reference: [FFXII Sector — Monographs](https://www.ff12sector.com/ff12_monographs.php). The offers have not all been individually verified in gameplay.
