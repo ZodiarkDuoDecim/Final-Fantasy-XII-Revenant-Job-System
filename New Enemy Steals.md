@@ -19,6 +19,10 @@ Only newly assigned item IDs are included here. Existing steals that merely chan
 | Enemy | New RJS Steal | Rarity |
 |---|---|---|
 | Firemane | Fire Style | Rare |
+| Mimic Queen | Zwill Blade | Rare |
+| Demon Wall (unit 0) | Storm Spear | Rare |
+| Demon Wall (unit 1) | Ice Style | Rare |
+| Vinuskar | Lit Style | Rare |
 | Tyrant | Terra Blade | Rare |
 | Hydro | Fomalhaut | Rare |
 | Hell Wyrm | Gendarme | Common |
@@ -50,6 +54,8 @@ Only newly assigned item IDs are included here. Existing steals that merely chan
 | Slyt | Kiku-ichimonji | Rare |
 | Phoenix | Girandole Bow | Rare |
 
+The Demon Wall rows correspond to distinct unit records in `rwg_b.ard`; their exact encounter order is not established here.
+
 The two Shadowseer rows are separate ARD unit records sharing the same bestiary entry. Their in-game names and encounter availability should be verified before treating them as interchangeable.
 
 ## Reading the guide
@@ -57,5 +63,6 @@ The two Shadowseer rows are separate ARD unit records sharing the same bestiary 
 - Rarity refers to the configured Steal slot (Common, Uncommon or Rare), not a measured success rate.
 - Some encounters are one-time opportunities. Steal before defeating the enemy.
 - This is a campaign reference, not a claim that these items cannot be stolen anywhere else in the original Zodiac games.
-- Verification so far: 17 of the 166 ARDs included in v3.5.1; 21 named new reward records. Two additional changed records without a bestiary ID are omitted pending identification.
-- Original IZJS baseline: original English-patched game ARDs. TZA supplementary references: [Item Location Reference Guide](https://gamefaqs.gamespot.com/ps4/191202-final-fantasy-xii-the-zodiac-age/faqs/63057) and [Weapons Guide](https://www.ff12sector.com/ff12_weapons.php). These are references, not a completed record-by-record TZA audit.
+- Verification so far: 32 of the 166 ARDs included in v3.5.1; 25 named new reward records. Two additional changed records without a bestiary ID are omitted pending identification.
+- Original IZJS baseline: original English-patched game ARDs. TZA supplementary references: [Item Location Reference Guide](https://gamefaqs.gamespot.com/ps4/191202-final-fantasy-xii-the-zodiac-age/faqs/63057) and [Weapons Guide](https://www.ff12sector.com/ff12_weapons.php). Additional TZA campaign reference: [Bestiary — GameFAQs](https://gamefaqs.gamespot.com/ps4/191202-final-fantasy-xii-the-zodiac-age/faqs/82302/bestiary). These are references, not a completed record-by-record TZA audit.
+- The full RJS package contains 203 equipment Steal slots with known bestiary IDs in campaign ARDs (including repeated enemy records and existing IZJS rewards). This is not the count of new Steals. The remaining maps must be compared before classifying those entries as new.
