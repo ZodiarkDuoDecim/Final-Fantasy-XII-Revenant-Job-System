@@ -23,7 +23,7 @@ Explore the mechanics and reference tables of Revenant Job System:
 | Guide | Description |
 |---|---|
 | [Weapon Procs](Weapon%20Procs.md) | Additional weapon effects, activation chances, and targeting. |
-| [Equipment Steals](New%20Enemy%20Steals.md) | RJS equipment Steal rewards in the main campaign and Trial Mode. |
+| [Modified Enemy Steals](New%20Enemy%20Steals.md) | Only enemy Steal rewards changed by RJS. |
 | [Enemy EXP & LP Progression](LP%20and%20EXP%20Enemies%20Progression.md) | Reward multipliers by enemy classification. |
 | [Bazaar List](Bazaar%20List.md) | Bazaar recipes and rewards. |
 | [Innate Special Skills](Innate%20Special%20Skills%20from%20Characters.md) | Character-specific innate abilities. |
