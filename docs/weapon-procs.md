@@ -1,3 +1,7 @@
+# Revenant Job System — Weapon Procs
+
+[Home](../README.md) · [Documentation](README.md) · [Latest release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)
+
 ## How to read the tables
 
 - **Proc:** the selected RJS action name, as exported by the lab.
@@ -182,3 +186,7 @@ All 80 selections have an explicit activation chance. Weapons without a selected
 | Time Style | Comet | 10% | Single target |
 | Dark Style | Breakart | 15% | Single target |
 | Holy Style | Radiance | 15% | Single target |
+
+---
+
+[Home](../README.md) · [Documentation](README.md) · [Latest release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)

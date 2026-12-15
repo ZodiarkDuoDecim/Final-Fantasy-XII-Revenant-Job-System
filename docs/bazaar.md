@@ -1,5 +1,8 @@
 # Revenant Job System — Bazaar List
 
+[Home](../README.md) · [Documentation](README.md) · [Latest release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)
+
+
 Complete list of the **128 Bazaar offers** in Revenant Job System Indev (P09E), organized by acquisition method.
 
 | Type | How to unlock | Offers |
@@ -159,3 +162,7 @@ Once an offer is unlocked, purchase it from the Bazaar for the listed price in G
 | 📘 Grimoire: Sage | **Sage's Monograph ×1** | Speak to any merchants 100 times. | 25,000 |
 | 📘 Grimoire: Scholar | **Scholar's Monograph ×1** | Speak to armor merchants 15 times. | 22,000 |
 | 📘 Grimoire: Warmage | **Warmage's Monograph ×1** | Check a Hunt Board 20 times. | 20,000 |
+
+---
+
+[Home](../README.md) · [Documentation](README.md) · [Latest release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)

@@ -10,30 +10,44 @@
 </p>
 
 <p align="center">
-  <b>Latest public release: v3.5.1</b><br>
-  Designed for the original PlayStation 2 version and PCSX2.
+  <a href="https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest"><img src="https://img.shields.io/github/v/release/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System?label=Latest%20release&color=8c713f&style=for-the-badge" alt="Latest public release"></a>
+  <img src="https://img.shields.io/badge/Platform-PS2%20%2F%20PCSX2-355b76?style=for-the-badge" alt="Platform: PS2 and PCSX2">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest"><b>Download Latest Release</b></a> &nbsp;·&nbsp;
+  <a href="docs/installation.md">Installation Guide</a> &nbsp;·&nbsp;
+  <a href="docs/README.md">Gameplay Documentation</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases">Release History</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/issues">Report a Bug</a>
 </p>
 
 ---
 
+## Download & Installation
+
+Get the latest public RJS package from **[GitHub Releases](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)** and select the installation archive under **Assets**. The download page and version badge follow the latest public release automatically.
+
+For the complete installation procedure, requirements, compatibility notes and installer information, see the **[Installation Guide](docs/installation.md)**.
+
 ## Gameplay Documentation
 
-Explore the mechanics and reference tables of Revenant Job System:
+All player guides are collected in the **[RJS Documentation Library](docs/README.md)**.
 
 | Guide | Description |
 |---|---|
-| [Weapon Procs](Weapon%20Procs.md) | Additional weapon effects, activation chances, and targeting. |
-| [Modified Enemy Steals](New%20Enemy%20Steals.md) | Only enemy Steal rewards changed by RJS. |
-| [Enemy EXP & LP Progression](LP%20and%20EXP%20Enemies%20Progression.md) | Reward multipliers by enemy classification. |
-| [Bazaar List](Bazaar%20List.md) | Bazaar recipes and rewards. |
-| [Innate Special Skills](Innate%20Special%20Skills%20from%20Characters.md) | Character-specific innate abilities. |
-| [Magick Properties](Magics%20Property.md) | Reference guide to Magick properties. |
+| [Weapon Procs](docs/weapon-procs.md) | Weapon-triggered Magicks and Skills, activation chances and targeting. |
+| [Magick Properties](docs/magick-properties.md) | Elemental Magick status effects and tier-based chances. |
+| [Innate Special Skills](docs/innate-skills.md) | The six playable characters' innate augments. |
+| [Modified Enemy Steals](docs/enemy-steals.md) | Only Steal rewards modified by RJS. |
+| [Enemy EXP & LP Progression](docs/enemy-rewards.md) | Experience bonuses and LP multipliers by enemy classification. |
+| [Bazaar List](docs/bazaar.md) | All 128 listed Bazaar offers, materials, costs and rewards. |
 
-[View the latest release and changelog](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)
+> The documentation library identifies guide-specific scope where known. In particular, the Bazaar guide retains its original Indev (P09E) designation.
 
 ---
 
-# Introduction
+## Introduction
 
 What started as a simple dream eventually became years of dedication.
 
@@ -46,71 +60,6 @@ The result is **Revenant Job System** — a complete gameplay overhaul that rede
 Every major system has been handcrafted, extensively tested, and continuously refined to create a new and ambitious way to experience **Final Fantasy XII International Zodiac Job System**.
 
 ---
->
-<h1><span style="color:red">Installation Guide</span></h1>
-
-# 1. Download
-
-Download the latest release from the Releases section on the right side of the repository's main page.
-
-# 2. Extract the Files
-
-Extract the downloaded archive containing the RJS installation files.
-
-# 3. Prepare Your ISO
-
-Place your legally obtained **FFXII IZJS ISO** in the same folder as **Install.bat** and **ff12-iso-dumper.exe**.
-
-Do not remove or modify any of the other files included with the installer.
-- (or things may not happen as expected)
-
-# 4. Rename Your ISO
-
-Rename your original ISO to: **FFXII.iso** - Since **ff12-iso-dumper.exe** need to recognize and apply the Mod into ISO.
-
-# 5. Run the Installer
-
-Execute Install.bat and wait for the process to finish. Once the terminal window closes, the patched ISO should be generated in the same folder as:
-
-- **FFXIIRJS.iso** - The Generated Modded ISO from IZJS in this case.
-
-# 6. Play the Game
-
-Load **FFXIIRJS.iso** using your preferred setup:
-
-**PS2 Emulator**: Compatible PlayStation 2 emulators.
-
-**PS2 Console**: OPL is recommended; an exFAT storage setup is recommended where supported by your configuration.
-
-**PS3 Console**: Use a compatible PS2 game-loading method.
-
-Or **Any other Emulator** using PCSX2's Code.
-
-- **Compatibility may vary depending on your emulator, console configuration, and storage setup.**
-
-# 7. Report Bugs
-
-Found a bug or encountered an unexpected issue? Please report it through the Issues tab on the main RJS GitHub repository page.
-
-When reporting a bug, include as much relevant information as possible, such as the affected area, the steps to reproduce the issue, and your setup.
-
-Final Notes & Personal Comments
-
-I decided to remove the previous installer after it triggered two antivirus warnings on VirusTotal. Xeavin brought these warnings to my attention, and I wanted to take them seriously rather than overlook them.
-
-I also wanted to rebuild this section of the project and reconsider the installation process. The previous toolset included FFgriever's ISO Dumper 2.0 for FFXII IZJS, which had already been extensively tested. However, I decided that I did not want to keep that prebuilt executable as part of the project distribution.
-
-For now, this installer provides an alternative while keeping the process as straightforward as possible: place your ISO alongside the required files, run the batch script, and let it generate the patched image.
-
-If you have any feedback about the installer, the installation process, or potential improvements, feel free to share your thoughts with me or Xeavin over at Sky Pirate's Den.
-
-Thank you for reading, and thank you for supporting Final Fantasy XII: Revenant Job System!
----
-
-Enjoy!
-
----
-
 
 ## Completely Overhauled Equipment
 
@@ -248,13 +197,13 @@ Archery, firearms, and bombs have received new ammunition types and effects, inc
 
 ---
 
-# Coming Soon
+## Coming Soon
 
 More screenshots, gameplay previews, documentation, balance refinements, and additional feature showcases.
 
 ---
 
-# Join Our Discord
+## Join Our Discord
 
 <p align="center">
   <a href="https://discord.com/widget?id=1086738678354821281&theme=dark">
@@ -270,7 +219,7 @@ More screenshots, gameplay previews, documentation, balance refinements, and add
 
 ---
 
-# Ownership, Credits & Permissions
+## Ownership, Credits & Permissions
 
 Revenant Job System is a fan-made modification created for **Final Fantasy XII International Zodiac Job System**.
 
@@ -282,7 +231,7 @@ This repository does **not** distribute a Final Fantasy XII game ISO. You must p
 
 ---
 
-# Credits
+## Credits
 
 - **Sky Pirate's Den** — Community support and valuable feedback.
 - **ffgriever** — FF12 PS2 ISO Dumper/Repacker and ISO patching tools.
