@@ -172,7 +172,7 @@ All 80 selections have an explicit activation chance. Weapons without a selected
 | Doom Mace | Poison | 15% | Single target |
 | Zeus Mace | Tempest | 30% | Single target |
 
-## Styles / Measures
+## Styles
 
 | Weapon | Proc | Chance | Intended targeting |
 |---|---|---:|---|
