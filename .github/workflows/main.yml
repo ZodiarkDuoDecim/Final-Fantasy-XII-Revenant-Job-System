@@ -23,7 +23,8 @@ permissions:
 jobs:
   announce:
     # One-time replay requested after the Discord channel was cleared.
-    if: ${{ github.event_name != 'push' || github.event.head_commit.message == 'Basch: republish latest release after Discord cleanup [2026-12-15-0549]' }}
+    if: >-
+      ${{ github.event_name != 'push' || github.event.head_commit.message == 'Basch replay latest release after Discord cleanup 2026-12-15-0550' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
