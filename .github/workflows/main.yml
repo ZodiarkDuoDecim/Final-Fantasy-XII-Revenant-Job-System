@@ -1,6 +1,9 @@
 name: Discord Release Announcement
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/main.yml']
   release:
     types: [published]
   workflow_dispatch:
@@ -19,6 +22,8 @@ permissions:
 
 jobs:
   announce:
+    # One-time replay requested after the Discord channel was cleared.
+    if: ${{ github.event_name != 'push' || github.event.head_commit.message == 'Basch: republish latest release after Discord cleanup [2026-12-15-0549]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -68,7 +73,7 @@ jobs:
               return;
             }
             let release;
-            if(manual) {
+            if(manual||e.GITHUB_EVENT_NAME==="push") {
               const response=await fetch("https://api.github.com/repos/"+e.GITHUB_REPOSITORY+"/releases/latest",{headers:{Authorization:"Bearer "+e.GH_TOKEN,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},signal:AbortSignal.timeout(15000)});
               if(!response.ok)throw Error("Latest release lookup failed: HTTP "+response.status);
               release=await response.json();
