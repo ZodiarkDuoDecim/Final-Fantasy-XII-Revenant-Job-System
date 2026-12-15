@@ -1,6 +1,6 @@
 #  Revenant Job System - Innate Special Augment from Characters
 *Character Innate Special Augment Effect*
-- Vaan has **Thievery:** Enables the theft of superior and rare items.
+- Vaan has **Thievery:** Enables the theft of superior and rare items - (a secret about this is Vaan has Auto-Mug in Hands, since Thief's Gloves gives Mug whatever who uses the gloves to Steal to Deal damage as base of Attack of 75% Single Enemie)
 - Penelo has **Veil:** Avoid detection based on magick.
 - Basch has **Attack Boost:**   Increases Attack damage by 20%.
 - Fran has **Life Cloak:** Avoid detection based on low HP.
