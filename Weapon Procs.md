@@ -23,7 +23,7 @@
 | Rods | 3 |
 | Staves | 4 |
 | Maces | 3 |
-| Styles / Measures | 6 |
+| Styles | 6 |
 | **Total** | **80** |
 
 All 80 selections have an explicit activation chance. Weapons without a selected proc are omitted. This reference does not list ordinary status-on-hit effects, elemental damage, or equipment augments.
