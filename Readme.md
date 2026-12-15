@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Latest public release: v3.5.1/<br>
+  <b>Latest public release: v3.5.1<br>
   Designed for the original PlayStation 2 version and PCSX2.
 </p>
 
