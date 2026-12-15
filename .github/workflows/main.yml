@@ -38,7 +38,7 @@ jobs:
           node <<'BASCH'
           function buildPayload({release,bank,mode,notes,repo,now,random=Math.random}) {
             const groups=[bank.release_announcements,bank.update_announcements];
-            if(groups.some(g=>!Array.isArray(g)||g.length!==256)||new Set(groups.flat().map(x=>x.body)).size!==512||groups.flat().some(x=>typeof x.body!=="string"||!x.body.trim()||x.body.length>2000))throw Error("Invalid Basch announcement library");
+            if(groups.some(g=>!Array.isArray(g)||g.length!==256)||new Set(groups.flat().map(x=>x.body)).size!==512||groups.flat().some(x=>typeof x.body!=="string"||!x.body.trim()||x.body.length>2000||(x.body.match(/@everyone/g)||[]).length!==1||x.body.startsWith("@everyone")))throw Error("Invalid Basch announcement library");
             if(!release.tag_name||!release.html_url||release.draft)throw Error("No published release found");
             const base=`https://github.com/${repo}`;
             const candidates=(release.assets||[]).filter(a=>a.state!=="new"&&typeof a.browser_download_url==="string"&&a.browser_download_url.startsWith(base+"/releases/download/")&&/\.(7z|zip|rar)$/i.test(a.name||""));
@@ -55,7 +55,7 @@ jobs:
             const limit=4096-info.length-suffix.length;
             if(limit<100)throw Error("Release links exceed Discord description limit");
             const body=raw.length>limit?raw.slice(0,limit-25)+"\n\n… (notes truncated)":raw;
-            return {content:"@everyone\n\n"+group[Math.floor(random()*group.length)].body,allowed_mentions:{parse:["everyone"]},embeds:[{title:(update?`Revenant Job System • Update`:`Revenant Job System ${version}${pre?" • Preview":""}`).slice(0,256),url:release.html_url,description:info+body+suffix,color:update?9138495:pre?5659510:10248477,thumbnail:{url:`https://raw.githubusercontent.com/${repo}/main/images/final-logo.png`},footer:{text:`Basch fon Ronsenburg • ${heading}`},timestamp:now}]};
+            return {content:group[Math.floor(random()*group.length)].body,allowed_mentions:{parse:["everyone"]},embeds:[{title:(update?`Revenant Job System • Update`:`Revenant Job System ${version}${pre?" • Preview":""}`).slice(0,256),url:release.html_url,description:info+body+suffix,color:update?9138495:pre?5659510:10248477,thumbnail:{url:`https://raw.githubusercontent.com/${repo}/main/images/final-logo.png`},footer:{text:`Basch fon Ronsenburg • ${heading}`},timestamp:now}]};
           }
           const fs = require("node:fs");
           async function main() {
