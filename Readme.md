@@ -10,9 +10,25 @@
 </p>
 
 <p align="center">
-  <b>Latest public release: v3.5.1<br>
+  <b>Latest public release: v3.5.1</b><br>
   Designed for the original PlayStation 2 version and PCSX2.
 </p>
+
+---
+
+## Gameplay Documentation
+
+Explore the mechanics and reference tables of Revenant Job System:
+
+| Guide | Description |
+|---|---|
+| [Weapon Procs](Weapon%20Procs.md) | Additional weapon effects, activation chances, and targeting. |
+| [Enemy EXP & LP Progression](LP%20and%20EXP%20Enemies%20Progression.md) | Reward multipliers by enemy classification. |
+| [Bazaar List](Bazaar%20List.md) | Bazaar recipes and rewards. |
+| [Innate Special Skills](Innate%20Special%20Skills%20from%20Characters.md) | Character-specific innate abilities. |
+| [Magick Properties](Magics%20Property.md) | Reference guide to Magick properties. |
+
+[View the latest release and changelog](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)
 
 ---
 
