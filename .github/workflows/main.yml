@@ -55,7 +55,7 @@ jobs:
             const limit=4096-info.length-suffix.length;
             if(limit<100)throw Error("Release links exceed Discord description limit");
             const body=raw.length>limit?raw.slice(0,limit-25)+"\n\n… (notes truncated)":raw;
-            return {content:group[Math.floor(random()*group.length)].body,allowed_mentions:{parse:[]},embeds:[{title:(update?`Revenant Job System • Update`:`Revenant Job System ${version}${pre?" • Preview":""}`).slice(0,256),url:release.html_url,description:info+body+suffix,color:update?9138495:pre?5659510:10248477,thumbnail:{url:`https://raw.githubusercontent.com/${repo}/main/images/final-logo.png`},footer:{text:`Basch fon Ronsenburg • ${heading}`},timestamp:now}]};
+            return {content:"@everyone\n\n"+group[Math.floor(random()*group.length)].body,allowed_mentions:{parse:["everyone"]},embeds:[{title:(update?`Revenant Job System • Update`:`Revenant Job System ${version}${pre?" • Preview":""}`).slice(0,256),url:release.html_url,description:info+body+suffix,color:update?9138495:pre?5659510:10248477,thumbnail:{url:`https://raw.githubusercontent.com/${repo}/main/images/final-logo.png`},footer:{text:`Basch fon Ronsenburg • ${heading}`},timestamp:now}]};
           }
           const fs = require("node:fs");
           async function main() {
