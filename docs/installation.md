@@ -8,6 +8,8 @@
 
 [Download the latest public release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest) and select the RJS installation archive under **Assets**. The link always follows GitHub's latest stable release.
 
+> **v3.5.1a** restores the installer executable missing from the v3.5.1 package. Gameplay content is unchanged from v3.5.1.
+
 ## 2. Extract the Files
 
 Extract the downloaded archive containing the RJS installation files.

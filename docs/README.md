@@ -21,7 +21,7 @@ Your reference library for Final Fantasy XII: Revenant Job System (PS2).
 | [Weapon Procs](weapon-procs.md) | Weapon-triggered Magicks and Skills, activation chances and targeting. | 80 selections; runtime restrictions are noted in the guide. |
 | [Magick Properties](magick-properties.md) | Elemental Magick status effects and tier-based chances. | Player Magicks only. |
 | [Innate Special Skills](innate-skills.md) | The six playable characters' innate augments. | Character-specific effects. |
-| [Modified Enemy Steals](enemy-steals.md) | Only Steal rewards modified by RJS. | Explicitly labeled v3.5.1. |
+| [Modified Enemy Steals](enemy-steals.md) | Only Steal rewards modified by RJS. | Explicitly labeled v3.5.1a (gameplay data unchanged from v3.5.1). |
 | [Enemy EXP & LP Progression](enemy-rewards.md) | Experience bonuses and LP multipliers by enemy classification. | Enemy reward reference. |
 | [Bazaar List](bazaar.md) | All 128 listed Bazaar offers, materials, costs and rewards. | Source labeled Indev (P09E); public-release parity not verified. |
 

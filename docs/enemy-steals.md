@@ -1,4 +1,4 @@
-# Modified Enemy Steals — RJS v3.5.1
+# Modified Enemy Steals — RJS v3.5.1a
 
 [Home](../README.md) · [Documentation](README.md) · [Latest release](https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/latest)
 
@@ -59,7 +59,7 @@ Only Steal rewards changed by Revenant Job System are listed here. Unchanged rew
 
 > Items separated by slashes belong to distinct enemy unit records or encounter variants, not multiple rewards in a single Steal slot. Rarity reflects the configured slot. In-game availability of individual variants has not been tested.
 
-Verification: 40 distinct changed enemy/item/rarity combinations across 41 matched unit records. Compared 66 of the 166 ARDs in RJS v3.5.1 with original IZJS data. This list is limited to confirmed changes; the remaining maps have not been audited. All 20 Trial Mode ARDs retain their original Steal slot values.
+Verification: 40 distinct changed enemy/item/rarity combinations across 41 matched unit records. Compared 66 of the 166 ARDs in RJS v3.5.1 with original IZJS data; v3.5.1a is a packaging fix and does not change this gameplay data. This list is limited to confirmed changes; the remaining maps have not been audited. All 20 Trial Mode ARDs retain their original Steal slot values.
 
 ---
 

@@ -30,6 +30,8 @@ Get the latest public RJS package from **[GitHub Releases](https://github.com/Zo
 
 For the complete installation procedure, requirements, compatibility notes and installer information, see the **[Installation Guide](docs/installation.md)**.
 
+> **v3.5.1a** is a packaging fix for v3.5.1: it restores the missing installer executable. Gameplay content is unchanged from v3.5.1.
+
 ## Gameplay Documentation
 
 All player guides are collected in the **[RJS Documentation Library](docs/README.md)**.
